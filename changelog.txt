@@ -1,9 +1,13 @@
-Authentic Antietam 1.2.1 - officers' rank insignia and gunners' forearms
+Authentic Antietam 1.3.0 - other players' kits, the 79th New York, better hats
 
-- Fixed officers being offered another rank's insignia. A 2nd lieutenant could wear a 1st lieutenant's two collar bars, a captain a lieutenant's, and so on. About 650 wardrobe items were affected. Every officer's choices now carry only their own rank's insignia, including a few the base game itself had wrong (1st Virginia Cavalry lieutenants, a Balthis lieutenant colonel).
-- Fixed shirt-sleeve gunners in 32 battery crews having no forearms, their hands floating at the rolled-up sleeve. They now have bare forearms like the game's own shirt-sleeve men.
-- Fixed the officer portraits on the class-selection screen of nine renamed Union regiments showing the officer with no shins (boot-cut trousers drawn over low shoes): 100th PA, 53rd PA, 13th and 3rd PA Reserves, 102nd NY, 66th Ohio, 6th NH, 10th Maine and 59th NY.
-- Please update: players on different versions of the mod can see each other's kits mixed up (another pair of trousers or shoes, sometimes missing shins).
+- Fixed other players showing up with missing shins (low shoes under tucked trousers), white gaiters poking through their trousers, plumes on forage caps, sabre and other badges clipping on the wrong hat, and buckles off their belts. Players without the mod (and on other versions) send their kit as positions in each list, and the mod's new items had shuffled those lists. Every wardrobe is now laid out so any combination the game allows lands on items that fit together.
+- Probably also fixes officers showing up in the old red kepi with no hair (seen on the 10th Louisiana), the game's fallback when it can't read a kit.
+- Fixed "When changing from Waist Belt to Sword Belt no compatible children could be found" in the customizer (6th Louisiana Sergeant Major and 23 other kits). Every belt, hat and coat now has something it can be worn with.
+- New: the 79th New York "Cameron Highlanders" in place of the 28th Massachusetts (same brigade; they skirmished by the Sherrick farm at Antietam). Regulation blouses with New York buttons, sky-blue trousers and forage caps as they wore them in 1862, plus the game's own Kickstarter 79th NY pieces: Glengarry with the NY badge and 79, Cameron tartan trews and the Highlander shell jacket.
+- 4th Vermont: US belt plate instead of the State of New York one; officers' Hardee hats with the gold and black cord instead of green.
+- The Washington Artillery's and Rockbridge's beaver hats reshaped as the old-fashioned 1840 bell-crowned hats they bought in Hagerstown (they looked like stovepipe top hats), with real beaver fur.
+- Hats touched up: warmer bucktails that keep their shape, a properly crushed telescoped Hardee, worn caps without dark blotches, olive faded Berdan caps, finer gold officer cords, readable officers' badge numbers, warmer brass stars, ragged moth holes on the felt hats, and a button holding up the looped CS Hardee brims.
+- Please update: players on different versions of the mod can see each other's kits mixed up.
 - Still client-side only: you can join normal servers, and other players see the vanilla game.
 
-Built for the War of Rights patch of November 4, 2026 (Steam build 26426403).
+Built for the War of Rights patch of November 21, 2026 (Steam build 26832388).
