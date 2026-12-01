@@ -1,12 +1,7 @@
-Authentic Antietam 1.3.0 - other players' kits, the 79th New York, better hats
+Authentic Antietam 1.3.1 - eagle plate fix, brown gauntlets
 
-- Fixed other players showing up with missing shins (low shoes under tucked trousers), white gaiters poking through their trousers, plumes on forage caps, sabre and other badges clipping on the wrong hat, and buckles off their belts. Players without the mod (and on other versions) send their kit as positions in each list, and the mod's new items had shuffled those lists. Every wardrobe is now laid out so any combination the game allows lands on items that fit together.
-- Probably also fixes officers showing up in the old red kepi with no hair (seen on the 10th Louisiana), the game's fallback when it can't read a kit.
-- Fixed "When changing from Waist Belt to Sword Belt no compatible children could be found" in the customizer (6th Louisiana Sergeant Major and 23 other kits). Every belt, hat and coat now has something it can be worn with.
-- New: the 79th New York "Cameron Highlanders" in place of the 28th Massachusetts (same brigade; they skirmished by the Sherrick farm at Antietam). Regulation blouses with New York buttons, sky-blue trousers and forage caps as they wore them in 1862, plus the game's own Kickstarter 79th NY pieces: Glengarry with the NY badge and 79, Cameron tartan trews and the Highlander shell jacket.
-- 4th Vermont: US belt plate instead of the State of New York one; officers' Hardee hats with the gold and black cord instead of green.
-- The Washington Artillery's and Rockbridge's beaver hats reshaped as the old-fashioned 1840 bell-crowned hats they bought in Hagerstown (they looked like stovepipe top hats), with real beaver fur.
-- Hats touched up: warmer bucktails that keep their shape, a properly crushed telescoped Hardee, worn caps without dark blotches, olive faded Berdan caps, finer gold officer cords, readable officers' badge numbers, warmer brass stars, ragged moth holes on the felt hats, and a button holding up the looped CS Hardee brims.
+- Fixed the eagle plate on the Federal cartridge-box sling showing a jumble of textures (the sets with the dark grey satinet or sky-blue kersey canteen cover).
+- New: brown leather gauntlets for Union artillery gunners and NCOs, on a fatigue blouse "& Brown Gauntlets", alongside the buff ones (Campbell's, Stewart's and Cook's batteries; Cooper's NCOs). Officers keep the buff pair.
 - Please update: players on different versions of the mod can see each other's kits mixed up.
 - Still client-side only: you can join normal servers, and other players see the vanilla game.
 
