@@ -1,8 +1,6 @@
-Authentic Antietam 1.3.3 - the 79th's regimental colour, trousers in socks
+Authentic Antietam 1.3.4 - the December 11 game patch
 
-- The 79th New York now carries its own regimental colour: blue silk with the eagle over the New York / United States shield, "79th REGt N.Y.S.V." and "EXCELSIOR", and the thistle on a St Andrew's cross; on the back the regulation eagle, "N.Y. VOL. 79th REGIMENT INFANTRY". (It carried the national on both staffs before.)
-- Union infantry: about one man in ten wears his trousers tucked into his socks, as on the march.
-- Please update: players on different versions of the mod can see each other's kits mixed up.
+- Checked against the War of Rights patch of December 11, 2026: none of the files the patch changed are ones the mod replaces, and the mod's item data rebuilt on the new game data comes out identical. No download is needed; the mod works as before.
 - Still client-side only: you can join normal servers, and other players see the vanilla game.
 
-Built for the War of Rights patch of November 21, 2026 (Steam build 26832388).
+Built for the War of Rights patch of December 11, 2026 (Steam build 27321723).
