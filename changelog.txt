@@ -1,6 +1,6 @@
-Authentic Antietam 1.3.4 - the December 11 game patch
+Authentic Antietam 1.3.5 - the December 11 evening patch
 
-- Checked against the War of Rights patch of December 11, 2026: none of the files the patch changed are ones the mod replaces, and the mod's item data rebuilt on the new game data comes out identical. No download is needed; the mod works as before.
+- Checked against the game's second patch of December 11, 2026: it changed the main menu and the TAB scoreboard, neither of which the mod replaces. No download is needed; the mod works as before.
 - Still client-side only: you can join normal servers, and other players see the vanilla game.
 
-Built for the War of Rights patch of December 11, 2026 (Steam build 27321723).
+Built for the War of Rights patch of December 11, 2026 (Steam build 27324855).
