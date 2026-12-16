@@ -1,23 +1,5 @@
-Authentic Antietam 1.3.6 - player reports
+Authentic Antietam 1.3.7 - the December 16 patch
 
-Fixes
-- Officers' Austrian sleeve knots no longer poke through the cavalry gauntlet cuff (the Jeff Davis Legion's colonel and every frock coat worn with gauntlets).
-- Floating shoes over bare shins (seen on the 4th Texas) came from version 1.2 and were fixed in 1.3. If you still see it on someone, they need to update.
+- Updated for the game's December 16 patch. It changed the big candy cane's melee, nudged the hems of the stock greatcoat capes, and updated the engine and shaders. The mod replaces none of those files, so nothing needs downloading: the mod works as before.
 
-Iron Brigade
-- 2nd Wisconsin: the canvas leggings are back, beside new bootees with grey wool stockings under tucked trousers. The 2nd now has the dark-blue trousers: it drew dark blue in 1861 and was the only regiment of the brigade still in them.
-- 6th Wisconsin: sky-blue trousers.
-
-79th New York
-- A dark-blue kepi, and a dark-blue kepi with the red band and piping.
-
-Texas Brigade
-- 1st Texas: straw hats.
-- New: the Hardee hat looped up and pinned with a silver Texas star, for the 1st, 4th and 5th Texas.
-
-69th New York
-- Privates can now choose their footwear: bootees, canvas leggings, or barefoot. The regiment has a single shoe slot, so you pick the footwear through the trousers.
-
-You can still join normal servers, and players without the mod see the regular game.
-
-Built for the current War of Rights patch (Steam build 27414083).
+Built for the War of Rights patch of December 16, 2026 (Steam build 27440814).
